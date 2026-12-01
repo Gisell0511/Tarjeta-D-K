@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diego & Karla · Nuestra boda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<!-- INTRO: apertura del sobre -->
+
+<section id="intro" aria-label="Apertura">
+
+  <!-- Video de apertura -->
+  <video
+    id="introVideo"
+    src="assets/intro.mp4"
+    muted
+    playsinline
+    preload="auto"
+  ></video>
+
+  <!-- Tarjeta completa para la transición -->
+  <img
+    id="cardTransition"
+    src="assets/card-full.jpg"
+    alt=""
+  >
+
+  <!-- Nombres sobre el video -->
+  <div id="introNames">
+    <span>Diego</span>
+    <i>&amp;</i>
+    <span>Karla</span>
+  </div>
+
+  <!-- Mensaje para iniciar -->
+  <button id="tapStart" aria-label="Toca para abrir la invitación">
+    <span>Toca para abrir</span>
+    <i>✧</i>
+  </button>
+
+</section>
+
+
+
+<!-- RAMITAS que crecen con el scroll -->
+<svg id="branch" viewBox="0 0 60 1000" preserveAspectRatio="none" aria-hidden="true">
+  <path id="branchPath" d="M30 1000 C 5 880, 55 760, 28 640 S 5 400, 32 280 S 50 100, 30 0"/>
+  <g id="leaves"></g>
+</svg>
+
+<main id="card">
+
+  <section class="panel hero reveal">
+    <p class="small">Nos casamos</p>
+    <h1><span>Diego</span><i>&amp;</i><span>Karla</span></h1>
+    <p class="date" id="dateText">00 de mes de 0000</p>
+    <p class="guest" id="guest"></p>
+  </section>
+
+  <section class="panel verse reveal">
+    <p class="quote">“Escribe aquí el versículo o frase que eligieron.”</p>
+    <p class="small">Cita bíblica 0:00</p>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Faltan</h2>
+    <div class="count" id="count">
+      <div><b id="d">0</b><span>días</span></div>
+      <div><b id="h">0</b><span>horas</span></div>
+      <div><b id="m">0</b><span>min</span></div>
+      <div><b id="s">0</b><span>seg</span></div>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Cuándo y dónde</h2>
+    <div class="grid">
+      <article>
+        <h3>Ceremonia</h3>
+        <p>Nombre del lugar<br>Dirección<br><strong>0:00 p. m.</strong></p>
+        <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener">Cómo llegar</a>
+      </article>
+      <article>
+        <h3>Recepción</h3>
+        <p>Nombre del lugar<br>Dirección<br><strong>0:00 p. m.</strong></p>
+        <a class="btn" href="https://maps.google.com" target="_blank" rel="noopener">Cómo llegar</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Código de vestimenta</h2>
+    <p>Formal · tonos sage, crema y neutros.<br>Reservamos el blanco para la novia.</p>
+  </section>
+
+  <section class="panel reveal">
+    <h2>Con cariño</h2>
+    <p>Tu presencia es nuestro mejor regalo. Si deseas tener un detalle con nosotros, escribe aquí la información (lluvia de sobres, cuenta, etc.).</p>
+  </section>
+
+  <section class="panel final reveal">
+    <h2>Confirma tu asistencia</h2>
+    <p>Por favor confirma antes del <strong>00 de mes</strong>.</p>
+    <a id="rsvp" class="btn solid" href="#" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+    <p class="script">Diego &amp; Karla</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
